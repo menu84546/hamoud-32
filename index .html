@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu Fy – منيو إلكتروني</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5FAFA;--card:#fff;--ink:#0B2545;--mut:#5B6B7F;--teal:#12A89D;--teal2:#0E8077;--amber:#F4B942;--line:#DCE7E8;--hero:#0B2545;--soft:#E3F4F2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1A2E;--card:#12294A;--ink:#EAF3F5;--mut:#9FB3C8;--line:#22406A;--hero:#071426;--soft:#16365C}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Cairo,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--hero);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:800;font-size:22px}.logo b{color:var(--amber)}
+nav{display:flex;gap:18px;font-size:15px}nav a{opacity:.85}nav a:hover{opacity:1}
+.lang{display:flex;border:1px solid #ffffff66;border-radius:20px;overflow:hidden;direction:ltr}.lang button{background:none;border:0;color:#fff;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}.lang button.on{background:var(--amber);color:#0B2545;font-weight:800}
+.hero{background:var(--hero);color:#fff;padding:64px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.3;font-weight:800}
+.hero p{margin:16px 0 26px;color:#C9D8E6;max-width:48ch}
+.btn{display:inline-block;background:var(--amber);color:#0B2545;font-weight:800;padding:12px 26px;border-radius:10px}
+.btn.alt{background:none;color:#fff;border:1px solid #ffffff66;margin-inline-start:8px}
+.phone{width:230px;height:380px;margin:auto;background:#fff;border-radius:30px;border:6px solid #1d3a63;padding:22px 16px;display:flex;flex-direction:column;gap:12px}
+.bar{height:14px;border-radius:7px;background:#DCE7E8}.bar.t{background:var(--teal);width:55%;height:18px;margin:0 auto 6px}
+.blk{display:flex;gap:10px;align-items:center}.blk i{width:44px;height:44px;border-radius:10px;background:#FBE9BE;flex:none}.blk div{flex:1;display:grid;gap:6px}
+section{padding:60px 0}
+h2{font-size:30px;margin-bottom:8px}.sub{color:var(--mut);margin-bottom:28px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:4px}.card p{color:var(--mut);font-size:15px}
+.band{background:var(--soft)}
+.band .card{border-color:transparent}
+.band .ic{background:var(--hero);color:#fff}
+.contact{background:var(--hero);color:#fff;text-align:center}
+.contact p{color:#C9D8E6;margin:8px 0 22px}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.links a{padding:12px 22px;border-radius:10px;font-weight:600;color:#fff}
+.wa{background:#1FA855}.ig{background:#C13584}.fb{background:#1877F2}
+.num{display:block;font-size:26px;font-weight:800;margin:14px 0;direction:ltr;color:var(--amber)}
+footer{text-align:center;padding:22px;color:var(--mut);font-size:14px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}nav{display:none}.btn.alt{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Menu<b>Fy</b></a>
+<nav><a href="#services" data-i="n1"></a><a href="#admin" data-i="n2"></a><a href="#contact" data-i="n3"></a></nav>
+<div class="lang"><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<a class="btn" href="#contact" data-i="cta"></a><a class="btn alt" href="#services" data-i="more"></a>
+</div>
+<div class="phone" aria-hidden="true">
+<div class="bar t"></div>
+<div class="blk"><i></i><div><span class="bar"></span><span class="bar" style="width:60%"></span></div></div>
+<div class="blk"><i></i><div><span class="bar"></span><span class="bar" style="width:45%"></span></div></div>
+<div class="blk"><i></i><div><span class="bar"></span><span class="bar" style="width:70%"></span></div></div>
+<div class="blk"><i></i><div><span class="bar"></span><span class="bar" style="width:50%"></span></div></div>
+</div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2 data-i="sh"></h2><p class="sub" data-i="ss"></p>
+<div class="grid">
+<div class="card"><div class="ic">📱</div><h3 data-i="s1t"></h3><p data-i="s1d"></p></div>
+<div class="card"><div class="ic">🎨</div><h3 data-i="s2t"></h3><p data-i="s2d"></p></div>
+<div class="card"><div class="ic">🌐</div><h3 data-i="s3t"></h3><p data-i="s3d"></p></div>
+<div class="card"><div class="ic">🔗</div><h3 data-i="s4t"></h3><p data-i="s4d"></p></div>
+<div class="card"><div class="ic">⚡</div><h3 data-i="s5t"></h3><p data-i="s5d"></p></div>
+<div class="card"><div class="ic">🤝</div><h3 data-i="s6t"></h3><p data-i="s6d"></p></div>
+</div></div></section>
+
+<section class="band" id="admin"><div class="wrap">
+<h2 data-i="ah"></h2><p class="sub" data-i="as"></p>
+<div class="grid">
+<div class="card"><div class="ic">➕</div><h3 data-i="a1t"></h3><p data-i="a1d"></p></div>
+<div class="card"><div class="ic">✏️</div><h3 data-i="a2t"></h3><p data-i="a2d"></p></div>
+<div class="card"><div class="ic">👁️</div><h3 data-i="a3t"></h3><p data-i="a3d"></p></div>
+<div class="card"><div class="ic">🗂️</div><h3 data-i="a4t"></h3><p data-i="a4d"></p></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2 data-i="ch"></h2><p data-i="cp"></p>
+<a class="num" href="tel:+963985694173">+963 985 694 173</a>
+<div class="links">
+<a class="wa" href="https://wa.me/963985694173" target="_blank" rel="noopener">WhatsApp</a>
+<a class="ig" href="https://www.instagram.com/menufy" target="_blank" rel="noopener">Instagram</a>
+<a class="fb" href="https://www.facebook.com/menufy" target="_blank" rel="noopener">Facebook</a>
+</div></div></section>
+</main>
+<footer><span data-i="foot"></span> Mhd · Menu Fy © 2026</footer>
+
+<script>
+var T={
+ar:{n1:"خدماتنا",n2:"لوحة الإدارة",n3:"تواصل معنا",h1:"منيو إلكتروني احترافي لمطعمك أو مقهاك",hp:"في Menu Fy نصمم لك منيو إلكتروني أنيق يفتحه زبائنك من الجوال، مع لوحة إدارة تتحكم منها بالأصناف والأسعار بنفسك.",cta:"تواصل معنا",more:"تعرّف على خدماتنا",
+sh:"خدماتنا",ss:"كل ما يحتاجه مطعمك أو مقهاك ليظهر بشكل عصري ومرتب أمام زبائنه.",
+s1t:"منيو إلكتروني",s1d:"قائمة طعام رقمية سريعة تعمل على كل الأجهزة بدون تحميل أي تطبيق.",
+s2t:"تصميم يشبه هويتك",s2d:"ألوان وخطوط وشعار مطعمك بتنسيق احترافي ومرتب.",
+s3t:"عربي وإنجليزي",s3d:"قائمتك بلغتين ليفهمها الزبائن المحليون والسياح.",
+s4t:"رابط خاص وQR",s4d:"رابط باسم مطعمك مع رمز QR تضعه على الطاولات أو الواجهة.",
+s5t:"سرعة وسهولة",s5d:"تفتح الصفحة بثوانٍ وتناسب شاشات الجوال والتابلت والكمبيوتر.",
+s6t:"دعم ومتابعة",s6d:"فريقنا معك للمساعدة بأي استفسار أو تعديل تحتاجه.",
+ah:"لوحة الإدارة",as:"واجهة بسيطة تعدّل منها منيو مطعمك بنفسك وفي أي وقت، بدون خبرة تقنية.",
+a1t:"إضافة أصناف",a1d:"أضف صنفاً جديداً بالاسم والسعر والوصف والصورة.",
+a2t:"تعديل وحذف",a2d:"غيّر الأسعار والأسماء أو احذف أي صنف خلال ثوانٍ.",
+a3t:"إخفاء وإظهار",a3d:"أخفِ الصنف مؤقتاً إذا نفد وأظهره عند توفره.",
+a4t:"تنظيم الأقسام",a4d:"رتّب القائمة إلى أقسام مثل المقبلات والمشروبات والحلويات.",
+ch:"للاستفسار عن خدماتنا",cp:"يسعدنا تواصلك معنا عبر واتساب أو الاتصال أو صفحاتنا على السوشيال ميديا.",foot:"تصميم وتطوير:"},
+en:{n1:"Services",n2:"Admin panel",n3:"Contact",h1:"A professional digital menu for your restaurant or café",hp:"Menu Fy builds an elegant digital menu your customers open on their phones, with an admin panel to manage items and prices yourself.",cta:"Contact us",more:"Explore our services",
+sh:"Our services",ss:"Everything your restaurant or café needs to look modern and organized in front of customers.",
+s1t:"Digital menu",s1d:"A fast digital menu that works on every device with no app to install.",
+s2t:"Design that fits your brand",s2d:"Your colors, fonts and logo in a clean, professional layout.",
+s3t:"Arabic & English",s3d:"Your menu in two languages for locals and tourists.",
+s4t:"Private link & QR code",s4d:"A link with your restaurant’s name plus a QR code for your tables or storefront.",
+s5t:"Fast and easy",s5d:"Opens in seconds and fits phones, tablets and computers.",
+s6t:"Support",s6d:"Our team is with you for any question or change you need.",
+ah:"Admin panel",as:"A simple interface to update your menu yourself at any time, with no technical skills.",
+a1t:"Add items",a1d:"Add a new item with its name, price, description and photo.",
+a2t:"Edit and delete",a2d:"Change prices and names or remove any item in seconds.",
+a3t:"Hide and show",a3d:"Hide an item temporarily when it runs out and show it when it’s back.",
+a4t:"Organize sections",a4d:"Arrange your menu into sections like starters, drinks and desserts.",
+ch:"Questions about our services?",cp:"Reach us on WhatsApp, by phone, or through our social media pages.",foot:"Designed & developed by"}
+};
+var lang="ar";
+function render(){
+var t=T[lang];
+document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=t[e.dataset.i]});
+document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===lang)});
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){lang=b.dataset.l;render()}});
+render();
+</script>
+</body>
+</html>
